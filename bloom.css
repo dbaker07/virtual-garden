@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #ffffff, #fbb9fc);
+    overflow: hidden;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+
+#garden {
+    position: relative;
+    width: 100vw;
+    height: 90vh;
+}
+
+.flower {
+    position: absolute;
+    font-size: 50px;
+    cursor: pointer;
+
+    transform: scale(0);
+    animation: bloom 1s forwards;
+}
+
+@keyframes bloom {
+    from {
+        transform: scale(0);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+.popup {
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background: white;
+    padding: 20px;
+
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+
+    display: none;
+
+    max-width: 400px;
+    text-align: center;
+}
+
+.popup.show {
+    display: block;
+}
+
+.popup button {
+    margin-top: 15px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
